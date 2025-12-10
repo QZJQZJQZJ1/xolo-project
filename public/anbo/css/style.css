@@ -1,0 +1,170 @@
+@charset "utf-8";
+/* CSS Document */
+
+/**-- 背景 --**/
+.bg_f {
+    background-color: #ffffff;
+}
+.bg_e7 {
+    background-color: #e7e7e7;
+}
+.bg_f8 {
+    background-color: #f8f8f8;
+}
+.bg {
+    position: relative;
+    min-height: 100vh;
+    background-image: url(../images/bg.png);
+    background-size: 100%;
+    padding: 0.6rem 0;
+    /* padding: 1rem 0.8rem 1.3rem; */
+}
+
+/**-- 字符间距 --**/
+.zt4_3 {
+    letter-spacing: 0.5em;
+    margin-right: -0.5em;
+}
+
+.top_box {
+    width: 86%;
+    margin: 0 auto;
+    display: block;
+    background-color: #fff;
+    padding: 0.2rem;
+    padding-top: 0.6rem;
+    border-radius: 0.3rem;
+    -webkit-border-radius: 0.3rem;
+    -moz-border-radius: 0.3rem;
+    -ms-border-radius: 0.3rem;
+    -o-border-radius: 0.3rem;
+    box-shadow: 7px 6px 0 2px #71717161;
+}
+.top_img {
+    width: 80%;
+    margin: 0 auto 0.8rem;
+    display: block;
+}
+.zt {
+    width: 30%;
+    margin: 0 auto 0.8rem;
+    display: block;
+}
+.res {
+    text-align: center;
+    font-size: 0.3rem;
+}
+
+.cw {
+    margin-bottom: 0.6rem;
+}
+.zq {
+    margin-bottom: 0.6rem;
+}
+.zq p {
+    margin: 0.2rem 0;
+}
+
+.dc {
+    margin-bottom: 0.6rem;
+}
+.dc p {
+    margin: 0.2rem 0;
+}
+
+.tip {
+    margin-bottom: 0.4rem;
+}
+.tip p {
+    margin: 0.2rem 0;
+}
+
+/* 本例子css */
+.picFocus {
+    margin: 0 auto;
+    width: 100%;
+    padding: 5px;
+    position: relative;
+    overflow: hidden;
+    zoom: 1;
+}
+.picFocus .hd {
+    width: 100%;
+    padding-top: 5px;
+    overflow: hidden;
+}
+.picFocus .hd ul {
+    margin-right: -5px;
+    overflow: hidden;
+    zoom: 1;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.picFocus .hd ul li {
+    padding-top: 5px;
+    margin: 0 0.2rem;
+    text-align: center;
+    width: 15%;
+    max-height: 2rem;
+}
+.picFocus .hd ul li img {
+    width: 100%;
+    border: 2px solid #ddd;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.picFocus .hd ul li.on img {
+    border-color: #f60;
+}
+.picFocus .bd li {
+    vertical-align: middle;
+}
+.picFocus .bd img {
+    /* width: 467px; */
+    /* height: 230px; */
+    display: block;
+}
+
+.bom {
+    background-color: #fff;
+    /* background-image: url('../images/cen_bg.png'); */
+    background-size: 100% 100%;
+    width: 86%;
+    margin: 1.6rem auto 0.3rem;
+    display: block;
+    padding: 0.2rem;
+    padding-top: 0.6rem;
+    border-radius: 0.3rem;
+    -webkit-border-radius: 0.3rem;
+    -moz-border-radius: 0.3rem;
+    -ms-border-radius: 0.3rem;
+    -o-border-radius: 0.3rem;
+    box-shadow: 7px 6px 0 2px #71717161;
+}
+p.title {
+    text-align: center;
+    font-size: 0.54rem;
+}
+.info {
+    padding: 0.4rem;
+}
+.info_li {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-size: 0.34rem;
+    margin: 0.4rem 0;
+}
+.info_left {
+    /* width: 22%; */
+    word-break: keep-all;
+}
+
+#lbtx {
+    visibility: hidden;
+}
